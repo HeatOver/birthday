@@ -1,0 +1,103 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Birthday Adventure</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <main class="welcome">
+<img
+      id="welcomeBoard"
+      src="assets/backgrounds/welcome board.png"
+      alt="Welcome board"
+      class="welcome-board"
+    >
+
+    <button
+      id="startButton"
+      class="start-button"
+      onclick="startGame()"
+    >
+      START ADVENTURE
+    </button>
+
+    <!-- Cat is now separate from the button -->
+    <img
+      id="cat"
+      src="assets/characters/cat.png"
+      alt="Cat"
+      class="cat"
+    >
+    <img
+  id="snake"
+  src="assets/characters/snake.png"
+  alt="Snake"
+  class="snake"
+>
+
+<div id="dialogBox" class="dialog-box">
+
+  <div class="dialog-name" id="dialogName">
+    RANDOM CAT
+  </div>
+
+  <div class="dialog-text" id="dialogText">
+    Hello! I've never seen you around here
+    before. Who are you?
+  </div>
+
+  <div class="dialog-next" onclick="nextDialog()">
+    ▼ NEXT
+  </div>
+
+</div>
+
+<!-- Parcel PIN puzzle -->
+<div id="parcelPuzzle" class="parcel-puzzle">
+
+  <div class="puzzle-title">PARCEL SECURITY</div>
+
+  <p>Enter the 4-digit parcel PIN</p>
+
+  <div class="pin-inputs">
+    <input class="pin-digit" type="text" inputmode="numeric"
+      pattern="[0-9]*" maxlength="1" autocomplete="off">
+    <input class="pin-digit" type="text" inputmode="numeric"
+      pattern="[0-9]*" maxlength="1" autocomplete="off">
+    <input class="pin-digit" type="text" inputmode="numeric"
+      pattern="[0-9]*" maxlength="1" autocomplete="off">
+    <input class="pin-digit" type="text" inputmode="numeric"
+      pattern="[0-9]*" maxlength="1" autocomplete="off">
+  </div>
+
+  <button type="button" onclick="checkParcelPin()">
+    SUBMIT
+  </button>
+
+  <p id="pinMessage"></p>
+
+</div>
+
+<img 
+id="storyImage" 
+class="story-image" 
+src="" alt="">
+
+<button
+  id="continueButton"
+  class="continue-button"
+  onclick="startImageSequence()"
+>
+  CONTINUE
+</button>
+
+  </main>
+  <script src="dialogues.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
+
